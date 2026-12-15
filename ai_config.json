@@ -1,0 +1,9 @@
+{
+  "_راهنما": "provider را از ollama / openrouter / gemini / groq / custom انتخاب کن. model خالی = انتخاب خودکار (فقط برای ollama و openrouter). کلید API (اگر لازم بود) را در فایل ai_key.txt بنویس.",
+  "provider": "ollama",
+  "model": "",
+  "base_url": "",
+  "temperature": 0.2,
+  "max_tokens": 1200,
+  "timeout": 180
+}

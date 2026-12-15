@@ -1,0 +1,186 @@
+{
+  "alerts": {
+    "ضستا1068": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:33.613115",
+      "dismissed_status": "green",
+      "last_score": 81.7,
+      "alert_type": "claude"
+    },
+    "ضخود1324": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:34.649543",
+      "dismissed_status": "green",
+      "last_score": 74.5,
+      "alert_type": "deepseek"
+    },
+    "ضهرم1040": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:35.679521",
+      "dismissed_status": "green",
+      "last_score": 79.9,
+      "alert_type": "claude"
+    },
+    "ضملت1025": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:36.712146",
+      "dismissed_status": "green",
+      "last_score": 77.0,
+      "alert_type": "deepseek"
+    },
+    "ضخود1322": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:37.765363",
+      "dismissed_status": "green",
+      "last_score": 75.6,
+      "alert_type": "claude"
+    },
+    "ضملت1026": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:38.788737",
+      "dismissed_status": "green",
+      "last_score": 74.8,
+      "alert_type": "deepseek"
+    },
+    "ضملت1024": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:39.808261",
+      "dismissed_status": "green",
+      "last_score": 72.0,
+      "alert_type": "deepseek"
+    },
+    "ضخود1320": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:40.839587",
+      "dismissed_status": "green",
+      "last_score": 76.1,
+      "alert_type": "claude"
+    },
+    "ضملت1023": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:41.889021",
+      "dismissed_status": "green",
+      "last_score": 81.6,
+      "alert_type": "claude"
+    },
+    "ضملت1021": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:42.924611",
+      "dismissed_status": "green",
+      "last_score": 80.1,
+      "alert_type": "claude"
+    },
+    "ضملت1022": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:43.969139",
+      "dismissed_status": "green",
+      "last_score": 81.2,
+      "alert_type": "claude"
+    },
+    "ضستا1069": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:45.005149",
+      "dismissed_status": "green",
+      "last_score": 76.7,
+      "alert_type": "claude"
+    },
+    "ضخود1321": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:46.036640",
+      "dismissed_status": "green",
+      "last_score": 75.8,
+      "alert_type": "claude"
+    },
+    "ضفلا1019": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:47.068419",
+      "dismissed_status": "green",
+      "last_score": 72.0,
+      "alert_type": "deepseek"
+    },
+    "ضذوب1027": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:48.110769",
+      "dismissed_status": "green",
+      "last_score": 72.0,
+      "alert_type": "deepseek"
+    },
+    "ضشنا1304": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:49.151318",
+      "dismissed_status": "green",
+      "last_score": 80.2,
+      "alert_type": "claude"
+    },
+    "ضمخا1051": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:50.198154",
+      "dismissed_status": "green",
+      "last_score": 80.4,
+      "alert_type": "claude"
+    },
+    "ضخود1318": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:23:51.249752",
+      "dismissed_status": "green",
+      "last_score": 77.4,
+      "alert_type": "claude"
+    },
+    "ضخود1323": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:24:09.247678",
+      "dismissed_status": "green",
+      "last_score": 75.5,
+      "alert_type": "claude"
+    },
+    "ضخود1319": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:24:10.315441",
+      "dismissed_status": "green",
+      "last_score": 75.5,
+      "alert_type": "claude"
+    },
+    "ضدرو1009": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:24:11.361123",
+      "dismissed_status": "yellow",
+      "last_score": 70.5,
+      "alert_type": "deepseek"
+    },
+    "ضسپا1050": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:24:12.398002",
+      "dismissed_status": "green",
+      "last_score": 76.4,
+      "alert_type": "claude"
+    },
+    "ضملت1020": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:24:13.459337",
+      "dismissed_status": "green",
+      "last_score": 80.3,
+      "alert_type": "claude"
+    },
+    "ضستا1065": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:24:14.506925",
+      "dismissed_status": "green",
+      "last_score": 76.7,
+      "alert_type": "claude"
+    },
+    "ضمخا1056": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:24:15.535102",
+      "dismissed_status": "green",
+      "last_score": 81.9,
+      "alert_type": "claude"
+    },
+    "ضسپا1049": {
+      "dismissed": false,
+      "last_alert_time": "2026-12-15T09:24:16.555803",
+      "dismissed_status": "green",
+      "last_score": 75.7,
+      "alert_type": "claude"
+    }
+  }
+}

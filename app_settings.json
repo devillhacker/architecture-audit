@@ -1,0 +1,65 @@
+{
+  "theme": "light",
+  "alert_rules": {
+    "deepseek": {
+      "enabled": true,
+      "min_score": 70,
+      "color": "green"
+    },
+    "grok": {
+      "enabled": true,
+      "min_score": 70,
+      "color": "purple"
+    },
+    "pgpt": {
+      "enabled": true,
+      "min_score": 70,
+      "color": "green"
+    },
+    "combined": {
+      "enabled": true,
+      "deepseek_min": 80,
+      "grok_min": 50,
+      "pgpt_min": 70,
+      "color": "gold"
+    },
+    "early_buy": {
+      "enabled": true,
+      "min_score": 80,
+      "color": "bright_green"
+    },
+    "starting": {
+      "enabled": true,
+      "min_score": 65,
+      "color": "orange"
+    },
+    "claude": {
+      "enabled": true,
+      "min_score": 75,
+      "color": "teal"
+    }
+  },
+  "alert_sounds": {
+    "deepseek": true,
+    "grok": true,
+    "pgpt": true,
+    "combined": true,
+    "early_buy": true,
+    "starting": true,
+    "claude": true
+  },
+  "claude_params": {},
+  "paper_params": {},
+  "alert_dismiss_buttons": {
+    "show_dismiss_forever": true,
+    "show_paper_buy": true,
+    "show_buy_quick": true,
+    "show_close": true
+  },
+  "alert_timeout": 120,
+  "alert_cooldown": 300,
+  "show_score_in_tooltip": true,
+  "auto_refresh_interval": 300,
+  "volume_refresh_on_start": true,
+  "show_legacy_ai": false
+}
